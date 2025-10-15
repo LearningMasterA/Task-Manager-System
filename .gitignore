@@ -1,0 +1,13 @@
+# Java
+/target
+*.jar
+*.war
+/.mvn
+.mvn/wrapper/maven-wrapper.jar
+
+# Node
+/node_modules
+/build
+
+# system
+.DS_Store
