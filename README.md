@@ -38,7 +38,6 @@ npm start
 
 
 ## Frontend enhancements
-- Upgraded UI: Material UI (MUI) components
 - State management: Redux Toolkit (tasks + auth)
 - Full task create form with PDF upload (max 3), priority, due date
 
